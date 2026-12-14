@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**Corporate Action Explainer** is an [Agent Skill](https://github.com/vercel-labs/skills) that explains what a **bonus, split, buyback, rights issue, dividend, demerger or merger** does to an Indian shareholder’s holding — **step by step**, from the exchange filing.
+
+### Problem it solves
+Chat answers often guess ratios, confuse tender vs open-market buybacks, halve cost basis on bonus incorrectly, or tell the user whether to tender. This skill takes ratios and dates only from the **BSE/NSE announcement or letter of offer**, shows outcomes of each choice, and refuses tender/apply advice.
+
+### What this repo is
+- One runnable skill: [`skills/corporate-action-explainer/SKILL.md`](./skills/corporate-action-explainer/SKILL.md)
+- Filing-first procedure; tax rates only from current official sources when searchable — otherwise “check the current rule”
+- Worked example under [`examples/`](./examples/)
+- Shared Market Skills rules in [`shared/`](./shared/)
+
+### Who it is for
+Shareholders and learners who want a clear map of what the company filed. Educational only. Not tax, legal or investment advice. Personal project — not related to any employer.
+
+### What you should attach
+The stock-exchange corporate filing (or letter of offer). News is only a pointer to find that filing.
+
+### Install
+```bash
+npx skills add VitruvianBrain/corporate-action-explainer
+```
+Then restart the agent, attach the filing, and run `/corporate-action-explainer`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
