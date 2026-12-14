@@ -1,0 +1,19 @@
+{
+  "name": "corporate-action-explainer",
+  "version": "0.2.0",
+  "description": "Show step by step what a bonus, split, buyback, rights, dividend, demerger or merger does to an Indian shareholder's holding.",
+  "author": {
+    "name": "Abhilash Rathod"
+  },
+  "homepage": "https://github.com/VitruvianBrain/corporate-action-explainer#readme",
+  "repository": "https://github.com/VitruvianBrain/corporate-action-explainer",
+  "license": "MIT",
+  "keywords": [
+    "india",
+    "markets",
+    "sebi",
+    "skills",
+    "compliance",
+    "corporate-action-explainer"
+  ]
+}
